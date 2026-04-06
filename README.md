@@ -21,3 +21,12 @@ Follow these simple steps to get started:
 1. Clone the repository:
    ```bash
    git clone https://github.com/NATHESH6/machinery.git
+2.Navigate to the project directory:
+  ```bash
+  cd machinery
+```
+3.Install dependencies:
+ ```bash
+  [add your dependency installation command, e.g., npm install, pip install -r requirements.txt, etc.]
+```
+
